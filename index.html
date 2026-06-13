@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FIFA World Cup 2026 Schedule (Bangladesh Edition)</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="View the FIFA World Cup 2026 match schedule and live scores, fully optimized for Bangladesh Standard Time (BST, UTC+6).">
+  <meta name="keywords" content="FIFA World Cup 2026, World Cup Schedule, World Cup Bangladesh Time, World Cup BST">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+
+  <div class="app-container">
+    
+    <!-- Application Header -->
+    <header>
+      <div class="logo-section">
+        <div class="logo-icon">🏆</div>
+        <div class="logo-text">
+          <h1>World Cup 2026 Schedule</h1>
+          <p>BANGLADESH TIME EDITION</p>
+        </div>
+      </div>
+      
+      <div class="header-widgets">
+        <!-- Live BST Clock -->
+        <div id="live-clock"></div>
+        
+        <!-- Countdown Widget -->
+        <div class="countdown-widget">
+          <span id="countdown-label" class="countdown-label">Loading next match...</span>
+          <span id="countdown-timer" class="countdown-timer">00h 00m 00s</span>
+        </div>
+        
+        <!-- Timezone Toggle -->
+        <div class="timezone-widget">
+          <button class="tz-btn active" data-tz="BST" id="btn-bst">BST (UTC+6)</button>
+          <button class="tz-btn" data-tz="Local" id="btn-local">Stadium Local</button>
+        </div>
+      </div>
+    </header>
+    
+    <main>
+      
+      <!-- Schedule & Results Section -->
+      <section id="schedule-tab" class="tab-content active">
+        <!-- Search & Filters Panel -->
+        <div class="filters-panel">
+          <div class="filters-left">
+            <button class="filter-btn active" data-filter="all">All Matches</button>
+            <button class="filter-btn" data-filter="upcoming">Upcoming</button>
+            <button class="filter-btn" data-filter="live">Live Now</button>
+            <button class="filter-btn" data-filter="finished">Finished</button>
+          </div>
+          
+          <div class="filters-right">
+            <!-- Group Select Dropdown -->
+            <div class="select-wrapper">
+              <select id="group-select" class="filter-select">
+                <option value="all">All Groups & Rounds</option>
+                <option value="A">Group A</option>
+                <option value="B">Group B</option>
+                <option value="C">Group C</option>
+                <option value="D">Group D</option>
+                <option value="E">Group E</option>
+                <option value="F">Group F</option>
+                <option value="G">Group G</option>
+                <option value="H">Group H</option>
+                <option value="I">Group I</option>
+                <option value="J">Group J</option>
+                <option value="K">Group K</option>
+                <option value="L">Group L</option>
+                <option value="knockout">Knockout Phase</option>
+              </select>
+            </div>
+            
+            <!-- Search Inputs -->
+            <div class="search-wrapper">
+              <i>🔍</i>
+              <input type="text" id="match-search" class="search-input" placeholder="Search by team or group...">
+            </div>
+          </div>
+        </div>
+        
+        <!-- Grid for Match Cards -->
+        <div id="matches-container" class="matches-grid">
+          <!-- Dynamically Rendered by JS -->
+        </div>
+      </section>
+      
+    </main>
+    
+    <!-- Footer Section -->
+    <footer>
+      <p>© 2026 FIFA World Cup Bangladesh Schedule. All Match data compiled from <a href="https://worldcup26.ir" target="_blank" rel="noopener">WorldCup26 API</a>.</p>
+      <p style="margin-top: 4px; font-size: 11px; color: var(--text-muted);">Times automatically convert to UTC+6 Bangladesh Standard Time.</p>
+    </footer>
+    
+  </div>
+
+  <!-- Data files first, then Application logic -->
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
